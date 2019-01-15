@@ -6,7 +6,8 @@ A partir d’une classe on peut créer un ou plusieurs objets par instanciation 
 
 Les caractéristiques de la programmation objet sont : 
 
-    Encapsulation des données (attributs) et des comportements( méthodes) : les attributs et les méthodes sont définies dans le même environnement (capsule).
+    Encapsulation des données (attributs) et des comportements( méthodes) : 
+les attributs et les méthodes sont définies dans le même environnement (capsule).
     Masquage de l’information : l’utilisateur de la classe peut ne pas avoir accès directement aux attributs.
     Héritage : on peut définir une classe à partir d’une autre classe.
     Polymorphisme : une même méthode peut avoir un comportement différent en fonction de l’instance à la quelle est appliquée.
