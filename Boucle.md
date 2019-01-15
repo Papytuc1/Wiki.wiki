@@ -28,4 +28,4 @@ System.out.print(k * l + "\t");
 System.out.println();
 }
 ```
-Source Romain écopie;
+Source Romain &copie;
