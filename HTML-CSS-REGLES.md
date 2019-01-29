@@ -8,8 +8,9 @@ Suivre la hiéarchie des balises html pour un meilleur réferencement:
 
 A <span> element used to color a part of a text:
 
-```HTML <p>My mother has <span style="color:blue">blue</span> eyes.</p>```
-
+```HTML 
+<p>My mother has <span style="color:blue">blue</span> eyes.</p>
+```
     balise des liens: On peut ajouter des attributs comme le title="titre de la page" pour un meilleur réferencement le alt="description de l'image" permet de transmettre des informations par exemple pour un non-voyant
 
     Chemin absolue: C'est le lien qui fonctionne partout et doit être accessible tout le temps
