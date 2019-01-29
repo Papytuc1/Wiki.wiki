@@ -27,30 +27,36 @@ exemple : ./dossier/page.html
 
     Les Ancres: permet de descendre ou remonter à un endroit cibler par une "id" grâce à une Ancre Exemple:
 
-```HTML <div id="dernieres-nouvelles">...</div>```
-
+```HTML 
+<div id="dernieres-nouvelles">...</div>
+```
 Il suffira alors de faire un lien vers cet ancre :
 
-```HTML <a href="#dernieres-nouvelles">Les dernières nouvelles</a>```
-
+```HTML 
+<a href="#dernieres-nouvelles">Les dernières nouvelles</a>
+```
     Balise image: Pour le réf il faut attribuer leurs taille directement dans le lien
 
 Example
-```<img src="w3schools.jpg" alt="W3Schools.com" width="104" height="142">```
-
+```HTML 
+<img src="w3schools.jpg" alt="W3Schools.com" width="104" height="142">
+```
 background image permet de faire un arrière plan et écrire par dessus, la centrer.
 
     Balise button On peut y mettre un lien et le transformer avec un style button, on peut faire un "on Click" et s'en servir comme un vrai button Exemple
 
-```<button>Click me</button>```
-
+```HTML
+<button>Click me</button>
+```
 Petit rappel:
 
     div id="tuile": Il est unique sur une page html
     div class="Regis Bleu Petit": On utilise sur des choses qu'on peut ré-utilisable, tout leurs interêts est sur le fait de classifi
 
 EXEMPLE:
-```<div id="carre" class="taille couleur" </div>```
+```HTML
+<div id="carre" class="taille couleur" </div>
+```
 et coté CSS
 ```CSS
 .taille {
@@ -80,8 +86,9 @@ Description html
 
 Les balises à connaitre :
 header
-``` HTML<header> != <head> Le haut de page```
-
+``` HTML
+<header> != <head> Le haut de page
+```
 nav
 Barre de navigation
 
@@ -104,13 +111,14 @@ W3school : https://www.w3schools.com/html/default.asp
 
     Main: Il n'a pas les elements qui se répétent:
 
-```HTML <article>, <aside>, <footer>, <header>, or <nav> element```
+```HTML
+<article>, <aside>, <footer>, <header>, or <nav> element
+```
+L’élément HTML ```<main>``` représente le contenu majoritaire du ```<body>``` du document. Le contenu principal de la zone est constitué de contenu directement en relation, ou qui étend le sujet principal du document ou de la fonctionnalité principale d'une application.
 
-L’élément HTML <main> représente le contenu majoritaire du <body> du document. Le contenu principal de la zone est constitué de contenu directement en relation, ou qui étend le sujet principal du document ou de la fonctionnalité principale d'une application.
+Un document ne peut pas avoir plus d'un seul élément ```<main>``` sans attribut hidden.
 
-Un document ne peut pas avoir plus d'un seul élément <main> sans attribut hidden.
-
-Ce contenu doit être unique dans le document, excluant tout contenu qui est répété sur plusieurs documents comme des barres latérales, liens de navigation, informations relative au droit d'auteur, logo du site, et champs de recherche (sauf, bien entendu, si la fonctionnalité principale du document est un champ de recherche). <main> ne contribue pas au plan du document. Autrement dit, à la différence d'éléments tels que <body>, les niveaux de titre comme <h2>, etc. <main> n'affecte pas la structure même de la page, c'est un élément purement informatif.
+Ce contenu doit être unique dans le document, excluant tout contenu qui est répété sur plusieurs documents comme des barres latérales, liens de navigation, informations relative au droit d'auteur, logo du site, et champs de recherche (sauf, bien entendu, si la fonctionnalité principale du document est un champ de recherche). ```<main>``` ne contribue pas au plan du document. Autrement dit, à la différence d'éléments tels que <body>, les niveaux de titre comme <h2>, etc. <main> n'affecte pas la structure même de la page, c'est un élément purement informatif.
 
 Ce contenu doit être unique dans le document, excluant tout contenu qui est répété sur plusieurs documents comme des barres latérales, liens de navigation, informations relative au droit d'auteur, logo du site, et champs de recherche (sauf, bien entendu, si la fonctionnalité principale du document est un champ de recherche). https://developer.mozilla.org/fr/docs/Web/HTML/Element/main
 
