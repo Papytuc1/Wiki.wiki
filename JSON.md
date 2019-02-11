@@ -12,9 +12,9 @@ Méthodes utiles
 Convertir en string : stringify
 
 Cette fonction transforme un JSON en String
-
+```JS
 var myJSON = JSON.stringify(myObj);
-
+```
 Convertir en JSON : parse
 ```JS
 var myJSON = '{"name":"John", "age":31, "city":"New York"}';
